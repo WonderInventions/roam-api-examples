@@ -1,0 +1,23 @@
+{
+  "name": "roam-post-meeting-survey",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Roam bot that sends a short survey to everyone in a meeting after it ends.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.ts",
+    "export": "node --env-file-if-exists=.env src/export.ts",
+    "check": "tsc"
+  },
+  "dependencies": {
+    "@roamhq/sdk": "^0.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "typescript": "^7.0.2"
+  }
+}
